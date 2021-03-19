@@ -4,7 +4,7 @@ Construct dynamic zones and effectively determine players and parts within their
 * **Forum link:** [ZonePlus Roblox forum](https://devforum.roblox.com/t/zoneplus-v2-construct-dynamic-zones-and-effectively-determine-players-and-parts-within-their-boundaries/1017701)
 * **API documentation link:** [ZonePlus Documentation](https://1foreverhd.github.io/ZonePlus/#summary)
 
-![](https://devforum.roblox.com/uploads/default/original/4X/7/9/1/7917fa39e243ca439fe81756f6123aa86a8690a3.png)
+![](https://doy2mn9upadnk.cloudfront.net/uploads/default/original/4X/5/4/1/541a9006bd96ef2f47b5d2da99e4d8de3c540720.gif)
 
 Sample Snippets
 ```lua
