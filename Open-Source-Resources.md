@@ -7,7 +7,6 @@ Construct dynamic zones and effectively determine players and parts within their
 ![](https://doy2mn9upadnk.cloudfront.net/uploads/default/original/4X/f/a/c/facdfea262dcb18d6aa1f1e1205863f39bfe5e66.gif)
 
 Sample Snippets
-
 ```lua
 -- Assuming Zone script is in replicated storage
 local Zone = require(game:GetService("ReplicatedStorage").Zone)
