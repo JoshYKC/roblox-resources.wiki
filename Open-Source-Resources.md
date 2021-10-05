@@ -1,4 +1,4 @@
-## ZonePlus v2
+## ZonePlus v3
 Construct dynamic zones and effectively determine players and parts within their boundaries.
 
 * **Forum link:** [ZonePlus Roblox forum](https://devforum.roblox.com/t/zoneplus-v2-construct-dynamic-zones-and-effectively-determine-players-and-parts-within-their-boundaries/1017701)
