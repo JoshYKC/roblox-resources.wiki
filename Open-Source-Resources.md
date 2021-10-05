@@ -7,6 +7,7 @@ Construct dynamic zones and effectively determine players and parts within their
 ![](https://doy2mn9upadnk.cloudfront.net/uploads/default/original/4X/5/4/1/541a9006bd96ef2f47b5d2da99e4d8de3c540720.gif)
 
 Sample Snippets
+Player enters zone
 ```lua
 -- Assuming Zone script is in replicated storage
 local Zone = require(game:GetService("ReplicatedStorage").Zone)
@@ -20,4 +21,22 @@ end)
 zone.playerExited:Connect(function(player)
 	print(player.Name.." has exited the zone")
 end)
+```
+
+Item/object enters zone (v3)
+```lua
+-- This constructs a zone based upon a region, tracks a Zombie NPC, then listens for when the item (aka the Zombie) enters and exits the zone.
+local zoneCFrame = CFrame.new()
+local zoneSize = Vector3.new(100, 100, 100)
+local zone = Zone.fromRegion(zoneCFrame, zoneSize)
+
+zone.itemEntered:Connect(function(item)
+    print(("%s entered the zone!"):format(item.Name))
+end)
+
+zone.itemExited:Connect(function(item)
+    print(("%s exited the zone!"):format(item.Name))
+end)
+
+zone:trackItem(workspace.ZombieNPC)
 ```
