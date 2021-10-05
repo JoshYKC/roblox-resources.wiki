@@ -40,3 +40,12 @@ end)
 
 zone:trackItem(workspace.ZombieNPC)
 ```
+
+Item/object enters zone once
+```lua
+-- This is a one-time use method which calls the given function when the given item enters the zone
+local item = character:FindFirstChild("HumanoidRootPart")
+zone:onItemEnter(item, function()
+    print("The item has entered the zone!"))
+end)
+```
